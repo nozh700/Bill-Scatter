@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bill Splitter---Free Tool</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <div class="conatiner">
+        <h1>🍽️ Bill Spiltter</h1>
+        <p class="subtitle">Split any bill fairly among friends--instantly, for free</p>
+
+        <div class="card">
+            <label>Total Bill Amount (₹)</label>
+            <input type="number" id="totalBill" placeholder="e.g. 1200" min="0"/>
+
+            <label>Number of People</label>
+            <input type="number" id="numPeople" placeholder="e.g.4" min="1"/>
+
+            <label>Tip (%)</label>
+            <input type="number" id="tipPercent" placeholder="e.g.10" min="0" value="0"/>
+
+            <button onclick="calculate()">Calculate Split</button>
+        </div>
+        
+        <div class="result" id="result" style="display: none;">
+            <h2>Result</h2>
+            <p>Total with tip:<strong id="totalWithTip"></strong></p>
+            <p>Each Person pays:<strong id="perPerson"></strong></p>
+            <p>Tip per person:<strong id="tipPerPerson"></strong></p>
+        </div>
+        
+        <div class="footer">
+            <p>Made by<strong>Divyanshi Singh</strong></p>
+            <a class="dh-btn" href="https://digitalheroesco.com" target="_blank">Built for Digital Heroes</a>
+        </div> 
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
